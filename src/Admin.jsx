@@ -189,7 +189,7 @@ const [loginEmail, setLoginEmail] = useState('')
 const [loginPassword, setLoginPassword] = useState('')
 const [loginError, setLoginError] = useState('')
 useEffect(() => {
-  fetch("http://localhost:5000/api/portfolio")
+  fetch("https://hardik-portfolio-d1ma.onrender.com/api/portfolio")
     .then((response) => {
       if (!response.ok) {
         throw new Error("Could not load portfolio content.");
@@ -215,7 +215,7 @@ const handleLogin = async (event) => {
 
   try {
     const response = await fetch(
-      "http://localhost:5000/api/admin/login",
+      "https://hardik-portfolio-d1ma.onrender.com/api/admin/login",
       {
         method: "POST",
         headers: {
@@ -248,7 +248,7 @@ const handlePublish = async () => {
 
   try {
     const response = await fetch(
-      "http://localhost:5000/api/admin/publish",
+      "https://hardik-portfolio-d1ma.onrender.com/api/admin/publish",
       {
         method: "POST",
         headers: {
@@ -272,7 +272,7 @@ const handlePublish = async () => {
 };
 
 useEffect(() => {
-  fetch("http://localhost:5000/api/admin/session", {
+  fetch("https://hardik-portfolio-d1ma.onrender.com/api/admin/session", {
     credentials: "include",
   })
     .then((response) => {
@@ -392,7 +392,7 @@ useEffect(() => {
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/admin/upload",
+        "https://hardik-portfolio-d1ma.onrender.com/api/admin/upload",
         {
           method: "POST",
           credentials: "include",
