@@ -61,7 +61,7 @@ function App() {
   const [publishedData, setPublishedData] = useState(null)
 
   useEffect(() => {
-    fetch("https://hardik-portfolio-d1ma.onrender.com")
+    fetch("https://hardik-portfolio-d1ma.onrender.com/api/portfolio")
       .then((response) => {
         if (!response.ok) {
           throw new Error("Could not retrieve portfolio content.")
